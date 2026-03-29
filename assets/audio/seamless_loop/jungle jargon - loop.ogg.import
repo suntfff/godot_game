@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bpyl7718tqexg"
+path="res://.godot/imported/jungle jargon - loop.ogg-6e1a9f62df1eb2a9208b83807f9d393b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/seamless_loop/jungle jargon - loop.ogg"
+dest_files=["res://.godot/imported/jungle jargon - loop.ogg-6e1a9f62df1eb2a9208b83807f9d393b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

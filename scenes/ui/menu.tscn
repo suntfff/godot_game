@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c31yumxjmvnuk"]
+
+[ext_resource type="FontFile" uid="uid://ot56theqqy4s" path="res://assets/fonts/TinyAndChunkyRegular-m2Dz5.ttf" id="2_mcvr8"]
+
+[node name="Menu" type="Control" unique_id=873953832]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="StartButton" type="Button" parent="." unique_id=1559331410]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 131.0
+offset_right = 806.0
+offset_bottom = 254.0
+theme_override_fonts/font = ExtResource("2_mcvr8")
+theme_override_font_sizes/font_size = 24
+text = "NEW GAME"
+
+[node name="EndButton" type="Button" parent="." unique_id=1100766496]
+layout_mode = 0
+offset_left = 353.0
+offset_top = 329.0
+offset_right = 802.0
+offset_bottom = 450.0
+theme_override_fonts/font = ExtResource("2_mcvr8")
+theme_override_font_sizes/font_size = 24
+text = "EXIT	"

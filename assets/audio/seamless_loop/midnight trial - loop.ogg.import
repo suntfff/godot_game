@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://0ae5p4x0qikj"
+path="res://.godot/imported/midnight trial - loop.ogg-e1f3ad82f24571a5d02257d73fadb651.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/seamless_loop/midnight trial - loop.ogg"
+dest_files=["res://.godot/imported/midnight trial - loop.ogg-e1f3ad82f24571a5d02257d73fadb651.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

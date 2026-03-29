@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ifk1vp81os4d"
+path="res://.godot/imported/short circuit - loop.ogg-45c6f737d7c2537050d7f1b551e6bc4b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/seamless_loop/short circuit - loop.ogg"
+dest_files=["res://.godot/imported/short circuit - loop.ogg-45c6f737d7c2537050d7f1b551e6bc4b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
